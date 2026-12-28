@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/maretatech/.github/main/assets/banner.svg" alt="Mareta Tech — Cybersecurity, critical software engineering, and applied AI" width="100%" />
+  <img src="https://raw.githubusercontent.com/maretatech/.github/main/assets/banner.png" alt="Mareta Tech — Cybersecurity, critical software engineering, and applied AI" width="100%" />
 </p>
 
 <h1 align="center">Mareta Tech</h1>
